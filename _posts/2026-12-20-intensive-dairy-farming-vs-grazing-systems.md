@@ -1,10 +1,11 @@
 ---
+layout: post
 title: "What Is Intensive Dairy Farming, and How Does It Differ from Grazing Systems?"
 slug: "intensive-dairy-farming-vs-grazing-systems"
 topic_id: "KF-001"
 category: "Cow Biology & Comfort"
 level: "Basics"
-draft: true
+draft: false
 author: "Kukaf Consulting"
 description: "Learn how intensive zero-grazing TMR dairy systems differ from pasture-based grazing farms in housing, dry matter intake, milk yield, and cost structure."
 ---
