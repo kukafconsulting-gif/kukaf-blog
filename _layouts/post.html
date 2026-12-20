@@ -23,44 +23,87 @@ layout: default
 
 <article class="article-page" itemscope itemtype="https://schema.org/Article">
   <div class="container">
-    <header class="article-header">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <a href="https://kukaf.com">kukaf.com</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <a href="{{ '/' | relative_url }}">Blog</a>
       {% if post_category %}
-        <div class="article-badges">
-          <span class="badge badge-category">{{ post_category }}</span>
-        </div>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span>{{ post_category }}</span>
       {% endif %}
+    </nav>
+
+    <header class="article-header">
+      <div class="article-badges">
+        {% if post_category %}
+          <span class="badge badge-category">{{ post_category }}</span>
+        {% endif %}
+        {% if page.level %}
+          <span class="badge badge-level">{{ page.level }}</span>
+        {% endif %}
+      </div>
 
       <h1 class="article-title" itemprop="headline">{{ page.title }}</h1>
 
+      {% if page.description %}
+        <p class="article-lead">{{ page.description }}</p>
+      {% endif %}
+
       <div class="article-meta">
         <span class="meta-item meta-author" itemprop="author">{{ page.author | default: "Kukaf Dairy Consulting" }}</span>
-        <span class="meta-sep" aria-hidden="true">&middot;</span>
+        <span aria-hidden="true">&middot;</span>
         <time class="meta-item" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
           {{ page.date | date: "%B %-d, %Y" }}
         </time>
-        <span class="meta-sep" aria-hidden="true">&middot;</span>
+        <span aria-hidden="true">&middot;</span>
         <span class="meta-item">{{ read_time }} min read</span>
       </div>
     </header>
 
-    <div class="article-surface">
-      <div class="article-prose" itemprop="articleBody">
-        {{ main_body }}
+    <div class="article-layout">
+      <!-- Auto-generated Sticky Desktop Table of Contents -->
+      <aside class="article-toc" id="desktop-toc" aria-label="Table of contents" hidden>
+        <p class="toc-heading">On this page</p>
+        <ol class="toc-list" id="desktop-toc-list"></ol>
+      </aside>
+
+      <div class="article-surface">
+        <!-- Mobile / Tablet Collapsible TOC -->
+        <details class="mobile-toc" id="mobile-toc" hidden>
+          <summary>On this page</summary>
+          <ol class="toc-list" id="mobile-toc-list"></ol>
+        </details>
+
+        <div class="article-prose" id="article-prose" itemprop="articleBody">
+          {{ main_body }}
+        </div>
+
+        {% if has_references %}
+          <section class="references-box" aria-labelledby="references">
+            <div class="references-label">Academic &amp; Technical Sources</div>
+            <h2 id="references">{{ references_body }}
+          </section>
+        {% endif %}
+
+        <nav class="article-footer-nav" aria-label="Article navigation">
+          <a class="back-link" href="{{ '/' | relative_url }}">
+            <span aria-hidden="true">&larr;</span>
+            <span>Back to All Briefings</span>
+          </a>
+          <a class="back-link" href="https://kukaf.com">
+            <span>Visit kukaf.com</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </nav>
+
+        <div class="article-advisory-strip">
+          <div>
+            <h3>Applying these benchmarks on your farm?</h3>
+            <p>Explore Kukaf Consulting advisory services or share your barn parameters for a technical review.</p>
+          </div>
+          <a class="btn-strip" href="https://kukaf.com/#contact">Request Advisory &rarr;</a>
+        </div>
       </div>
-
-      {% if has_references %}
-        <section class="references-box" aria-labelledby="references">
-          <div class="references-label">Academic &amp; Technical Sources</div>
-          <h2 id="references">{{ references_body }}
-        </section>
-      {% endif %}
-
-      <nav class="article-footer-nav" aria-label="Article navigation">
-        <a class="back-link" href="{{ '/#articles' | relative_url }}">
-          <span aria-hidden="true">&larr;</span>
-          <span>Back to All Articles</span>
-        </a>
-      </nav>
     </div>
   </div>
 </article>

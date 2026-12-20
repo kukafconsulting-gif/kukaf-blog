@@ -6,13 +6,14 @@ subtitle: "Science-backed intensive dairy farming guidance built for high-output
 permalink: /about/
 ---
 
-Kukaf Dairy Consulting publishes practical, research-grounded technical briefings for intensive dairy farm owners, herd managers, nutritionists, and veterinary advisors.
+Kukaf Dairy Consulting publishes practical, research-grounded technical briefings for intensive dairy farm owners, herd managers, nutritionists, and veterinary advisors. Visit [kukaf.com](https://kukaf.com) for an overview of our advisory pillars and consulting services.
 
 ## Our editorial standard
 
 Every briefing translates peer-reviewed dairy science and standard reference texts into concrete barn-level benchmarks:
 
 - **Evidence first:** Figures, thresholds, and management recommendations are anchored to published research and established dairy textbooks.
+- **100% SI metric precision:** Feed intake, milk yield, stall dimensions, water supply, and thermal thresholds are reported consistently in metric units (`kg`, `L`, `m`, `°C`).
 - **Actionable audits:** Each article focuses on measurable herd bottlenecks, from lying time budgets and rumen stability to heat abatement and transition cow performance.
 
 ## Core coverage areas

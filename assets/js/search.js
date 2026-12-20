@@ -1,16 +1,21 @@
-/* Client-side keyword search for Kukaf Dairy Consulting (GitHub Pages compatible) */
+/* Client-side keyword search & category filtering for blog.kukaf.com (GitHub Pages compatible) */
 (function () {
+  "use strict";
+
   var input = document.getElementById("site-search-input");
   var dropdown = document.getElementById("site-search-results");
-  if (!input || !dropdown) return;
-
   var grid = document.getElementById("article-grid");
   var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll(".article-card")) : [];
   var countEl = document.getElementById("article-count");
   var emptyState = document.getElementById("search-empty-state");
+  var emptyQueryWrap = document.getElementById("search-empty-query-wrap");
   var emptyQuery = document.getElementById("search-empty-query");
+  var resetBtn = document.getElementById("reset-filters-btn");
+  var pillContainer = document.getElementById("category-pills");
+  var pills = pillContainer ? Array.prototype.slice.call(pillContainer.querySelectorAll("[data-filter-category]")) : [];
 
-  var indexUrl = input.getAttribute("data-search-index") || "/search.json";
+  var activeCategory = "all";
+  var indexUrl = input ? (input.getAttribute("data-search-index") || "/search.json") : "/search.json";
   var searchIndex = null;
   var loadingIndex = false;
 
@@ -46,6 +51,7 @@
   }
 
   function renderDropdown(items, query) {
+    if (!dropdown || !input) return;
     if (!query) {
       dropdown.hidden = true;
       dropdown.innerHTML = "";
@@ -83,37 +89,76 @@
     input.setAttribute("aria-expanded", "true");
   }
 
-  function filterCards(rawQuery) {
-    if (!grid) return false;
+  function applyFilters() {
+    if (!grid) return;
+    var rawQuery = input ? input.value : "";
     var query = rawQuery.trim().toLowerCase();
     var terms = query ? query.split(/\s+/) : [];
     var visible = 0;
 
     cards.forEach(function (card) {
+      var cardCat = (card.getAttribute("data-category") || "").toLowerCase();
       var haystack = (card.getAttribute("data-search") || "").toLowerCase();
-      var match = terms.every(function (t) {
+
+      var catMatch = activeCategory === "all" || cardCat === activeCategory;
+      var textMatch = !terms.length || terms.every(function (t) {
         return haystack.indexOf(t) !== -1;
       });
-      card.hidden = !match;
-      if (match) visible += 1;
+
+      var show = catMatch && textMatch;
+      card.hidden = !show;
+      if (show) visible += 1;
     });
 
     if (countEl) {
       countEl.textContent = visible + (visible === 1 ? " Article" : " Articles");
     }
+
     if (emptyState) {
       emptyState.hidden = visible > 0;
-      if (emptyQuery) emptyQuery.textContent = rawQuery.trim();
+      if (emptyQueryWrap && emptyQuery) {
+        if (query) {
+          emptyQueryWrap.hidden = false;
+          emptyQuery.textContent = rawQuery.trim();
+        } else {
+          emptyQueryWrap.hidden = true;
+          emptyQuery.textContent = "";
+        }
+      }
     }
-    return true;
+  }
+
+  function setCategory(cat) {
+    activeCategory = cat || "all";
+    pills.forEach(function (pill) {
+      var isMatch = (pill.getAttribute("data-filter-category") || "all") === activeCategory;
+      pill.classList.toggle("is-active", isMatch);
+      pill.setAttribute("aria-pressed", isMatch ? "true" : "false");
+    });
+    applyFilters();
+  }
+
+  pills.forEach(function (pill) {
+    pill.addEventListener("click", function () {
+      setCategory(pill.getAttribute("data-filter-category") || "all");
+    });
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      if (input) input.value = "";
+      renderDropdown([], "");
+      setCategory("all");
+    });
   }
 
   function handleSearch() {
+    if (!input) return;
     var raw = input.value;
     var query = raw.trim().toLowerCase();
 
     if (grid) {
-      filterCards(raw);
+      applyFilters();
       if (query) {
         var gridItems = cards
           .filter(function (c) {
@@ -161,27 +206,29 @@
     });
   }
 
-  input.addEventListener("input", handleSearch);
+  if (input) {
+    input.addEventListener("input", handleSearch);
 
-  input.addEventListener("focus", function () {
-    if (input.value.trim()) handleSearch();
-  });
+    input.addEventListener("focus", function () {
+      if (input.value.trim()) handleSearch();
+    });
 
-  input.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") {
-      input.value = "";
-      if (grid) filterCards("");
-      renderDropdown([], "");
-      input.blur();
-    } else if (e.key === "Enter" && grid) {
-      var section = document.getElementById("articles");
-      if (section) section.scrollIntoView({ behavior: "smooth" });
-      renderDropdown([], "");
-    }
-  });
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        input.value = "";
+        if (grid) applyFilters();
+        renderDropdown([], "");
+        input.blur();
+      } else if (e.key === "Enter" && grid) {
+        var section = document.getElementById("articles");
+        if (section) section.scrollIntoView({ behavior: "smooth" });
+        renderDropdown([], "");
+      }
+    });
+  }
 
   document.addEventListener("click", function (e) {
-    if (!e.target.closest(".site-search")) {
+    if (dropdown && input && !e.target.closest(".site-search")) {
       dropdown.hidden = true;
       input.setAttribute("aria-expanded", "false");
     }

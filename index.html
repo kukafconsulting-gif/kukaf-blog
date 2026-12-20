@@ -1,29 +1,92 @@
 ---
 layout: default
-title: "Evidence-Based Intensive Dairy Management"
+title: "Technical Blog"
 description: "Practical, peer-reviewed briefings on intensive dairy herd management, nutrition, cow comfort, transition health, and farm economics."
 ---
-<section class="hero-section">
-  <div class="container hero-inner">
-    <p class="hero-kicker">Kukaf Dairy Consulting &middot; Technical Publication</p>
-    <h1 class="hero-title">Evidence-Based Intensive Dairy Management</h1>
-    <p class="hero-subtitle">
-      Research-grounded technical briefings on herd nutrition, cow comfort, transition health, and farm economics for high-output confinement dairy operations.
-    </p>
-    <div class="hero-actions">
-      <a class="btn-primary" href="#articles">Explore Articles</a>
+{% assign latest_post = site.posts | first %}
+
+<section class="blog-hero">
+  <div class="container">
+    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+      <a href="https://kukaf.com">kukaf.com</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <span aria-current="page">Blog</span>
+    </nav>
+
+    <div class="blog-hero-top">
+      <p class="kicker">Kukaf Dairy Consulting &middot; Technical Publication</p>
+      <h1 class="blog-hero-title">Evidence-Based Intensive Dairy Briefings</h1>
+      <p class="blog-hero-subtitle">
+        Research-grounded field guides on cow comfort, ruminant physiology, TMR nutrition, and confinement herd economics—reported in 100% SI metric standards.
+      </p>
     </div>
+
+    {% if latest_post %}
+      {% assign feat_cat = latest_post.category %}
+      {% if feat_cat == nil or feat_cat == "" %}{% assign feat_cat = latest_post.categories | first %}{% endif %}
+      {% assign feat_excerpt = latest_post.description %}
+      {% if feat_excerpt == nil or feat_excerpt == "" %}{% assign feat_excerpt = latest_post.excerpt | strip_html | normalize_whitespace | truncate: 210 %}{% endif %}
+      {% assign feat_words = latest_post.content | number_of_words %}
+      {% assign feat_rt = feat_words | divided_by: 200 %}{% if feat_rt < 1 %}{% assign feat_rt = 1 %}{% endif %}
+
+      <article class="featured-card" aria-label="Featured Latest Briefing">
+        <div>
+          <div class="featured-badges">
+            <span class="featured-label">Latest Briefing</span>
+            {% if feat_cat %}<span class="badge badge-category">{{ feat_cat }}</span>{% endif %}
+            {% if latest_post.level %}<span class="badge badge-level">{{ latest_post.level }}</span>{% endif %}
+          </div>
+          <h2 class="featured-title">
+            <a href="{{ latest_post.url | relative_url }}">{{ latest_post.title }}</a>
+          </h2>
+          <p class="featured-excerpt">{{ feat_excerpt }}</p>
+          <div class="featured-meta">
+            <time datetime="{{ latest_post.date | date_to_xmlschema }}">{{ latest_post.date | date: "%B %-d, %Y" }}</time>
+            <span aria-hidden="true">&middot;</span>
+            <span>{{ feat_rt }} min read</span>
+          </div>
+        </div>
+
+        <div class="featured-aside">
+          <p class="featured-aside-label">Editorial Standard</p>
+          <p class="featured-aside-stat">Every briefing translates peer-reviewed ruminant science into measurable barn benchmarks.</p>
+          <a class="btn btn-primary" href="{{ latest_post.url | relative_url }}">Read Full Briefing &rarr;</a>
+        </div>
+      </article>
+    {% endif %}
   </div>
 </section>
 
 <section class="articles-section" id="articles" aria-labelledby="articles-heading">
   <div class="container">
-    <div class="section-header">
-      <div>
-        <h2 class="section-title" id="articles-heading">Latest Technical Briefings</h2>
-        <p class="section-subtitle">Peer-reviewed benchmarks and practical barn-level audits.</p>
+    <h2 class="sr-only" id="articles-heading">All Technical Briefings</h2>
+
+    {% assign all_categories = "" %}
+    {% for post in site.posts %}
+      {% assign c = post.category %}
+      {% if c == nil or c == "" %}{% assign c = post.categories | first %}{% endif %}
+      {% if c and c != "" %}
+        {% assign token = "|" | append: c | append: "|" %}
+        {% unless all_categories contains token %}
+          {% assign all_categories = all_categories | append: token %}
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+    {% assign unique_categories = all_categories | split: "|" %}
+
+    <div class="filter-toolbar" role="region" aria-label="Filter articles by category">
+      <div class="category-pills" id="category-pills">
+        <button type="button" class="filter-pill is-active" data-filter-category="all" aria-pressed="true">All Briefings</button>
+        {% for cat in unique_categories %}
+          {% if cat != "" %}
+            <button type="button" class="filter-pill" data-filter-category="{{ cat | downcase | escape }}" aria-pressed="false">{{ cat }}</button>
+          {% endif %}
+        {% endfor %}
       </div>
-      <span class="article-count" id="article-count">{{ site.posts | size }} {% if site.posts.size == 1 %}Article{% else %}Articles{% endif %}</span>
+
+      <div class="toolbar-meta">
+        <span class="article-count" id="article-count">{{ site.posts | size }} {% if site.posts.size == 1 %}Article{% else %}Articles{% endif %}</span>
+      </div>
     </div>
 
     {% if site.posts.size > 0 %}
@@ -37,15 +100,19 @@ description: "Practical, peer-reviewed briefings on intensive dairy herd managem
           {% if card_excerpt == nil or card_excerpt == "" %}
             {% assign card_excerpt = post.excerpt | strip_html | normalize_whitespace | truncate: 180 %}
           {% endif %}
+          {% assign p_words = post.content | number_of_words %}
+          {% assign p_rt = p_words | divided_by: 200 %}{% if p_rt < 1 %}{% assign p_rt = 1 %}{% endif %}
           {% assign search_blob = post.title | append: " " | append: card_category | append: " " | append: card_excerpt | append: " " | append: post.content | strip_html | normalize_whitespace | downcase %}
-          <article class="article-card" data-search="{{ search_blob | escape }}">
-            {% if card_category %}
-              <div class="card-top">
-                <div class="card-badges">
-                  <span class="badge badge-category">{{ card_category }}</span>
-                </div>
-              </div>
-            {% endif %}
+
+          <article class="article-card" data-category="{{ card_category | default: '' | downcase | escape }}" data-search="{{ search_blob | escape }}">
+            <div class="card-top">
+              {% if card_category %}
+                <span class="badge badge-category">{{ card_category }}</span>
+              {% else %}
+                <span class="badge badge-category">Technical Briefing</span>
+              {% endif %}
+              <span class="card-read-time">{{ p_rt }} min read</span>
+            </div>
 
             <h3 class="card-title">
               <a class="card-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
@@ -57,14 +124,15 @@ description: "Practical, peer-reviewed briefings on intensive dairy herd managem
               <time class="card-date" datetime="{{ post.date | date_to_xmlschema }}">
                 {{ post.date | date: "%B %-d, %Y" }}
               </time>
-              <span class="card-read-more" aria-hidden="true">Read more &rarr;</span>
+              <a class="card-read-more" href="{{ post.url | relative_url }}">Read &rarr;</a>
             </div>
           </article>
         {% endfor %}
       </div>
 
       <div class="empty-state" id="search-empty-state" hidden>
-        <p>No articles match "<strong id="search-empty-query"></strong>". Try another keyword.</p>
+        <p>No articles match your current filter<span id="search-empty-query-wrap"> for "<strong id="search-empty-query"></strong>"</span>.</p>
+        <button type="button" class="btn btn-secondary" id="reset-filters-btn">Clear filters</button>
       </div>
     {% else %}
       <div class="empty-state">
