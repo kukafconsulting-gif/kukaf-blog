@@ -1,0 +1,75 @@
+---
+layout: default
+title: "Evidence-Based Intensive Dairy Management"
+description: "Practical, peer-reviewed briefings on intensive dairy herd management, nutrition, cow comfort, transition health, and farm economics."
+---
+<section class="hero-section">
+  <div class="container hero-inner">
+    <p class="hero-kicker">Kukaf Dairy Consulting &middot; Technical Publication</p>
+    <h1 class="hero-title">Evidence-Based Intensive Dairy Management</h1>
+    <p class="hero-subtitle">
+      Research-grounded technical briefings on herd nutrition, cow comfort, transition health, and farm economics for high-output confinement dairy operations.
+    </p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#articles">Explore Articles</a>
+    </div>
+  </div>
+</section>
+
+<section class="articles-section" id="articles" aria-labelledby="articles-heading">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title" id="articles-heading">Latest Technical Briefings</h2>
+        <p class="section-subtitle">Peer-reviewed benchmarks and practical barn-level audits.</p>
+      </div>
+      <span class="article-count" id="article-count">{{ site.posts | size }} {% if site.posts.size == 1 %}Article{% else %}Articles{% endif %}</span>
+    </div>
+
+    {% if site.posts.size > 0 %}
+      <div class="article-grid" id="article-grid">
+        {% for post in site.posts %}
+          {% assign card_category = post.category %}
+          {% if card_category == nil or card_category == "" %}
+            {% assign card_category = post.categories | first %}
+          {% endif %}
+          {% assign card_excerpt = post.description %}
+          {% if card_excerpt == nil or card_excerpt == "" %}
+            {% assign card_excerpt = post.excerpt | strip_html | normalize_whitespace | truncate: 180 %}
+          {% endif %}
+          {% assign search_blob = post.title | append: " " | append: card_category | append: " " | append: card_excerpt | append: " " | append: post.content | strip_html | normalize_whitespace | downcase %}
+          <article class="article-card" data-search="{{ search_blob | escape }}">
+            {% if card_category %}
+              <div class="card-top">
+                <div class="card-badges">
+                  <span class="badge badge-category">{{ card_category }}</span>
+                </div>
+              </div>
+            {% endif %}
+
+            <h3 class="card-title">
+              <a class="card-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+            </h3>
+
+            <p class="card-excerpt">{{ card_excerpt }}</p>
+
+            <div class="card-footer">
+              <time class="card-date" datetime="{{ post.date | date_to_xmlschema }}">
+                {{ post.date | date: "%B %-d, %Y" }}
+              </time>
+              <span class="card-read-more" aria-hidden="true">Read more &rarr;</span>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+
+      <div class="empty-state" id="search-empty-state" hidden>
+        <p>No articles match "<strong id="search-empty-query"></strong>". Try another keyword.</p>
+      </div>
+    {% else %}
+      <div class="empty-state">
+        <p>No articles have been published yet. Check back soon for new technical briefings.</p>
+      </div>
+    {% endif %}
+  </div>
+</section>

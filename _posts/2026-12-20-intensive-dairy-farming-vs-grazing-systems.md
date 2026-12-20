@@ -6,7 +6,7 @@ topic_id: "KF-001"
 category: "Cow Biology & Comfort"
 level: "Basics"
 draft: false
-author: "Kukaf Consulting"
+author: "Kukaf Dairy Consulting"
 description: "Learn how intensive zero-grazing TMR dairy systems differ from pasture-based grazing farms in housing, dry matter intake, milk yield, and cost structure."
 ---
 
@@ -60,8 +60,6 @@ Well-managed spring grass is nutritionally dense, so the 50% yield gap between T
 Intensive dairying runs on management discipline. High fixed capital and daily operating costs (housing, skilled labor, feed storage, mixer diesel, machinery depreciation, and slurry handling) leave narrow room for drift.
 
 To protect the yield advantage in a TMR herd, focus daily checks on three areas: consistent mixer wagon loading and fresh bunk clearing, cow comfort with reliable bunk access so intake hits target DMI, and prevention of metabolic and udder health losses that quickly wipe out extra liters.
-
-Next in the Basics series: read **KF-002: The Cow's Daily Time Budget: Why She Needs 12 to 14 Hours of Lying Time Every Day** to see how barn schedules affect both rest and milk yield.
 
 ---
 ## References

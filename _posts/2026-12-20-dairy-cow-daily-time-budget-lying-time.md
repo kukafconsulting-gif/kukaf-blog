@@ -6,7 +6,7 @@ topic_id: "KF-002"
 category: "Cow Biology & Comfort"
 level: "Basics"
 draft: false
-author: "Kukaf Consulting"
+author: "Kukaf Dairy Consulting"
 description: "Discover the lactating dairy cow's 24-hour time budget, why each extra hour of lying time adds 1.45–1.6 L of milk, and how to eliminate hidden standing bottlenecks."
 ---
 

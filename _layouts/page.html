@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<section class="page-section">
+  <div class="container">
+    <header class="page-header">
+      {% if page.kicker %}
+        <span class="badge badge-category">{{ page.kicker }}</span>
+      {% endif %}
+      <h1 class="page-title">{{ page.title }}</h1>
+      {% if page.subtitle %}
+        <p class="page-subtitle">{{ page.subtitle }}</p>
+      {% endif %}
+    </header>
+
+    <div class="article-surface">
+      <div class="article-prose">
+        {{ content }}
+      </div>
+    </div>
+  </div>
+</section>

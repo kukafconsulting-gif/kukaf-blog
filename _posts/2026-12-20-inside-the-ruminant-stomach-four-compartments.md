@@ -6,7 +6,7 @@ topic_id: "KF-003"
 category: "Cow Biology & Comfort"
 level: "Basics"
 draft: false
-author: "Kukaf Consulting"
+author: "Kukaf Dairy Consulting"
 description: "A clear guide to the four chambers of the dairy cow's stomach—rumen, reticulum, omasum, and abomasum—and how microbial fermentation turns fiber into milk."
 ---
 

@@ -1,12 +1,9 @@
-title: "Kukaf Consulting"
+title: "Kukaf Dairy Consulting"
 description: "Science-Backed Intensive Dairy Farming Guides & Field Notes"
-theme: minima
+url: "https://blog.kukaf.com"
+baseurl: ""
 markdown: kramdown
 permalink: /:title/
-show_excerpts: true
 
 # Drafts stay hidden on the live site until moved to _posts/
 show_drafts: false
-
-header_pages:
-  - index.md
