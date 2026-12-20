@@ -72,4 +72,4 @@ A smooth lactation starts roughly 60 days before the calf hits the straw.
 - Review pen moves calmly around stage changes so cows spend their energy producing milk and supporting fetal growth instead of fighting for social rank.
 
 ## References
-- `Understanding the Dairy Cow (VetBooks.ir).pdf` (`Kukaf-reels research` Gemini Notebook)
+- `Understanding the Dairy Cow (VetBooks.ir).pdf`

@@ -75,4 +75,4 @@ Over a few weeks, staff start recognizing each group's normal baseline effortles
 - Record flagged tag numbers right away during the walk and follow up the same day so early signals turn into faster recovery.
 
 ## References
-- `Understanding the Dairy Cow (VetBooks.ir).pdf` (`Kukaf-reels research` Gemini Notebook)
+- `Understanding the Dairy Cow (VetBooks.ir).pdf`

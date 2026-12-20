@@ -77,4 +77,4 @@ Checking water pressure, trough cleanliness, and exit-lane congestion should be 
 - Pair summer sprinkler cooling with ample clean trough space so high-yielding and heat-stressed cows maintain both hydration and dry matter intake.
 
 ## References
-- `Cooling cows efficiently with sprinklers - Physiological responses to water spray.pdf` (`Kukaf-reels research` Gemini Notebook)
+- `Cooling cows efficiently with sprinklers - Physiological responses to water spray.pdf`

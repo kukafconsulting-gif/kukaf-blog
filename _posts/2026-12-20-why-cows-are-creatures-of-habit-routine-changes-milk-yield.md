@@ -73,4 +73,4 @@ Once calm consistency becomes normal across the whole team, cows respond quickly
 - Use simple written shift SOPs so relief staff and weekend crews match the exact same timing and calm handling standards as the core team.
 
 ## References
-- `Large Dairy Herd Management, 3rd Edition for split [1-632].pdf` (`Kukaf-reels research` Gemini Notebook)
+- `Large Dairy Herd Management, 3rd Edition for split [1-632].pdf`

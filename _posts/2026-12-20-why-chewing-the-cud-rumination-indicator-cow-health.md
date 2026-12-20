@@ -81,5 +81,5 @@ Subacute ruminal acidosis (SARA) closes the loop. Low rumen pH makes cows feel m
 - Log sudden drops in an individual cow's cud-chewing as an early prompt to check appetite, rumen fill, body temperature, and hoof comfort before milk yield drops.
 
 ## References
-- `Understanding the Dairy Cow (VetBooks.ir).pdf` (`Kukaf-reels research` Gemini Notebook)
+- `Understanding the Dairy Cow (VetBooks.ir).pdf`
 
