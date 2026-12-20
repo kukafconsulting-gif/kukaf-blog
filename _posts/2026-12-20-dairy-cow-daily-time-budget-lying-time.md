@@ -10,106 +10,67 @@ author: "Kukaf Consulting"
 description: "Discover the lactating dairy cow's 24-hour time budget, why each extra hour of lying time adds 1.45–1.6 L of milk, and how to eliminate hidden standing bottlenecks."
 ---
 
-# The Cow's Daily Time Budget: Why She Needs 12 to 14 Hours of Lying Time Every Day
+# The cow's daily time budget: why she needs 12 to 14 hours of lying time every day
 
-A dairy cow's day contains the exact same 24 hours as ours—and on an intensive farm, every minute of those 24 hours competes for space. One of the simplest, most powerful principles from *Large Dairy Herd Management* summarizes how a productive cow should spend her day:
+Every extra hour a lactating cow spends lying down supports 1.45 kg to 1.6 L more milk per day, according to research cited in *Large Dairy Herd Management* and *Dairy Herd Health*. When daily rest drops below 12 hours, farms leave roughly 1.1 kg of milk per cow per day on the table.
 
-> **A cow should be doing only three things: standing to be milked, standing to eat and drink, and lying down the rest of the time.**
+*Large Dairy Herd Management* sums up the entire 24-hour schedule in one practical rule: a cow should spend her day standing to be milked, standing to eat and drink, or lying down. Any other standing time (waiting in a holding pen, pacing behind crowded stalls, hesitating on a hard bed, or standing to cool off) cuts into milk yield and hoof health.
 
-Everything else—waiting in a crowded holding pen, standing in an alley because no stall is open, hesitating to lie down on a hard bed, or standing to escape heat—quietly steals both milk yield and hoof health.
+## The 24-hour confinement time budget
 
-Research puts a clear number on the payoff: **every extra hour of lying time supports 1.45 kg to 1.6 L more milk per day**. Conversely, farms face an opportunity milk loss of roughly **1.1 kg per cow per day for every hour that resting time drops below 12 hours**.
+Grant (2009), cited in *Large Dairy Herd Management*, breaks a lactating cow's day in freestall housing into these target blocks:
 
-Here is the complete 24-hour time budget, why resting wins over eating inside a cow's brain, and the four biggest bottlenecks that erode lying time on confinement farms.
-
----
-
-## The Complete 24-Hour Time Budget
-
-In confinement freestall housing, the target daily time budget (Grant, 2009 / *Large Dairy Herd Management*) breaks down as follows:
-
-| Daily Activity | Target Time (Hours/Day) | Key Notes & Benchmarks |
+| Daily activity | Target time (hours/day) | Benchmark notes |
 | --- | --- | --- |
-| **Lying / Resting** | **12 to 14 h** | Goal: **>12 h** for average cows; **>14 h** for elite high-yielding cows |
-| **Eating** | **3 to 5 h** | Spread across **9 to 14 meals per day** |
-| **Drinking** | **~0.5 h** | **~14 drinking bouts/day**; **>25%** of daily water is consumed in the 2 hours after milking |
-| **Social Interactions / Grooming** | **2 to 3 h** | Normal herd behavior and self-grooming |
-| **Outside Pen (Milking, Holding Pen, Travel, Lock-up)** | **2.5 to 3.5 h** | Includes milking parlor, holding pen, travel alleys, and headlock procedures |
-| **Ruminating** | **7 to 10 h**\* | Performed mostly while lying down; *not counted separately in the 24-hour sum* |
+| Lying / resting | 12 to 14 h | Over 12 h for average cows; over 14 h for elite high-yielding cows |
+| Eating | 3 to 5 h | Spread across 9 to 14 meals per day |
+| Drinking | About 0.5 h | About 14 bouts/day; over 25% of daily water occurs in the 2 h after milking |
+| Social interactions and grooming | 2 to 3 h | Normal herd interaction and self-grooming |
+| Outside pen (milking, holding pen, travel, lock-up) | 2.5 to 3.5 h | Parlor time, holding pen waits, alleys, and headlock procedures |
+| Ruminating | 7 to 10 h* | Done mostly while lying down; excluded from the 24 h sum |
 
-Notice how tight the math is. When cows spend **3 to 5 hours** eating, **~0.5 hours** drinking, **2 to 3 hours** socializing and grooming, and **2.5 to 3.5 hours** outside the pen, there is very little margin left. Push time away from the pen even an hour too high, and lying time—or eating time—has to give.
+The math leaves tight margins. Once eating (3 to 5 h), drinking (about 0.5 h), social time (2 to 3 h), and time outside the pen (2.5 to 3.5 h) are counted, adding even an extra hour away from the pen forces a cow to give up either lying or eating.
 
----
+## Why resting beats eating when time runs short
 
-## Why Resting Beats Eating in a Cow's Brain
+When cows lose access to both stalls and the feed bunk, they give up feeding time to catch up on sleep and rest. Resting outranks eating in a cow's daily priorities.
 
-Farm managers often assume that when a cow runs short of time, she will simply lie down less to make sure she eats enough. Behavioral research proves the exact opposite.
+Research quantifies that tradeoff cleanly: an extra 1.5 hours per day of forced standing is associated with 45 minutes less feeding time. Because cows prefer to ruminate while lying down, lost rest also lowers rumination quality and pushes up the risk of Subacute Ruminal Acidosis (SARA).
 
-When cows are simultaneously restricted from both feed and resting stalls, they **compensate for lost lying time at the expense of feeding time**. Resting is a higher-priority biological drive than eating.
+Dry and transition cows follow the same biology. Cows that rest and ruminate longer before calving tend to be more productive once lactation starts, so stall comfort and low stocking density matter well before fresh-cow lactation begins.
 
-The exact tradeoff is striking: an extra **1.5 hours per day of standing** is associated with a **45-minute reduction in feeding time**.
+## Four bottlenecks that steal lying time
 
-That tradeoff triggers a cascade of downstream risks:
+### Excessive time away from the pen
 
-- **Reduced rumination quality:** Because cows prefer to ruminate while lying down, lost resting time disrupts cud chewing and saliva buffering.
-- **Higher Subacute Ruminal Acidosis (SARA) risk:** Shorter, less consistent eating and rumination cycles destabilize rumen pH and increase the risk of SARA.
-- **Transition and dry cow consequences:** Resting is not only a lactating-cow priority. **Dry and transition cows that rest and ruminate longer are more productive after calving**, making stall comfort and low stocking density just as critical before fresh-cow lactation begins.
+Standing more than 2 hours a day waiting for milking, artificial insemination, pregnancy checks, or lock-ups directly increases the risk of sole ulcers, sole bruising, and white line lesions. Pen averages hide the worst cases. Audit the worst 25% of cows in each group, meaning the animals standing longest at the back of the holding pen.
 
----
+### Overstocking freestalls
 
-## The 4 Biggest Time-Budget Thieves on Intensive Farms
+Stocking above 100% reduces lying time and causes stall displacements as cows compete for beds. Aim for at least 1 stall per cow as the bare minimum, 10% surplus stalls (90% stocking) for standard milking pens, and 20% surplus stalls for fresh-cow groups.
 
-Even farms with well-formulated rations lose milk when barn schedules or housing design force cows to stand. Watch closely for these four major thieves:
+### Poor stall design and hard surfaces
 
-### 1. Excessive Time Away from the Pen
+Four stall flaws cause most hesitation and perching: too little cushion, poorly placed neck rails, restricted lunge or bob space, and poor air quality or vision inside the stall.
 
-Forcing cows to stand **more than 2 hours per day** waiting for milking, artificial insemination (AI), pregnancy checks, or lock-ups directly predisposes them to **sole ulcers, sole bruising, and white line lesions**.
+Two quick barn checks catch surface problems fast:
+- Knee-drop test: drop onto your knees on the stall bed. If it hurts you, the bed needs more bedding.
+- Curb-to-bedding level: keep sand or bedding level with the curb. Once bedding drops below the curb, usable stall length shrinks by 20 to 25 cm.
 
-Do not rely on pen averages when evaluating parlor waits. The cows most likely to break down with lameness are those at the back of the group. Always audit the **"worst 25% of cows"**—the animals waiting longest in the holding pen at each milking.
+Bedding choice shows up directly in hoof scores. In automated milking system (AMS) herd comparisons, deep-bedded sand stalls averaged 22.5% lameness prevalence compared with 40.9% on mattress stalls. Lame cows housed on mattresses also lose about 2 hours of lying time per day.
 
-### 2. Overstocking Freestalls
+### Heat stress
 
-Stocking pens above 100% of available stalls reduces lying time and increases cubicle displacements as cows compete for resting space.
+As the Temperature-Humidity Index (THI) climbs, cows stand up to shed body heat. Heat stress can cut lying time by up to 3.3 hours per day, triggering claw horn disruption that often appears as delayed lameness months later.
 
-- **Minimum standard:** At least **1 stall per cow (100% stocking)**.
-- **Preferred target:** **10% surplus stalls** (90% stocking) to preserve smooth resting behavior across the herd.
-- **Fresh-cow groups:** Aim for **20% surplus stalls** to protect vulnerable newly calved cows during peak transition stress.
+## Weekly time-budget audit checklist
 
-### 3. Poor Stall Design & Hard Surfaces
-
-When cows hesitate to lie down or perch half-in, half-out of a stall, the stall itself is usually fighting their biology. Four freestall failures cause the majority of resting problems:
-
-- **Lack of cushion** on the lying surface
-- **Poor neck-rail placement** that forces awkward standing or contact when rising
-- **Restricted lunge/bob space** that prevents a natural forward head lunge
-- **Poor air quality or vision** inside the stall
-
-Two practical barn checks quickly reveal surface issues:
-
-- **The knee-drop test:** Drop down onto your knees on the stall bed. If it hurts you, it needs more bedding.
-- **Curb-to-bedding level:** Keep sand or bedding **level with the curb**. When bedding drops below the curb, it effectively shortens the usable stall length by **20 to 25 cm**.
-
-Bedding type has measurable lameness impacts as well. In AMS herd comparisons, **deep-bedded sand** stalls showed dramatically lower lameness prevalence (**22.5%**) than **mattress** stalls (**40.9%**). Furthermore, lame cows housed on mattresses lose approximately **2 hours per day of lying time**—compounding both pain and lost milk production.
-
-### 4. Heat Stress
-
-When the Temperature-Humidity Index (THI) rises, cows instinctively stand up to expose more body surface area and dissipate heat. Heat stress can cut lying time by up to **3.3 hours per day**.
-
-The damage does not always appear immediately. Prolonged standing during hot weeks triggers claw horn disruption that surfaces as **delayed lameness months later**.
-
----
-
-## Practical Time-Budget Audit Checklist for Farm Managers
-
-Use this simple checklist to protect lying time and capture the milk already paid for in your feed bunk:
-
-- [ ] **Audit holding-pen wait times:** Target **<60 minutes per milking**, checking specifically the **worst 25% of cows** in each group.
-- [ ] **Cap total imposed chores:** Keep total time away from the pen (milking, travel, lock-ups, AI, and pregnancy checks) **under 3 hours per day**.
-- [ ] **Feed for post-milking appetite:** Ensure **65% of daily DMI** is available immediately when cows return from morning milking. Cows are crepuscular—naturally primed to eat at dawn and dusk—and should receive **105% of DMI daily** to allow *ad libitum* intake.
-- [ ] **Verify water access after milking:** Remember that **>25% of daily water** is consumed in the 2 hours after milking.
-- [ ] **Check stall comfort and stocking weekly:** Confirm bedding depth with the knee-drop test, keep sand/bedding level with the curb, inspect lunge space and neck-rail placement, and track stocking density against your **10% surplus** (and **20% surplus for fresh cows**) benchmarks.
-
-Protecting 12 to 14 hours of comfortable lying time is not a luxury—it is one of the highest-return management levers in intensive dairy farming.
+Use five concrete checks to protect 12 to 14 hours of rest:
+- Audit holding-pen waits with a target under 60 minutes per milking, measuring the worst 25% of cows in each group.
+- Keep total time outside the pen (milking, travel, lock-ups, AI, and pregnancy checks) under 3 hours per day.
+- Have 65% of daily DMI available at the bunk when cows return from morning milking, offering 105% of expected DMI daily to allow free-choice eating at their natural dawn and dusk peaks.
+- Confirm water trough access right after milking, since over 25% of daily water intake happens inside those first 2 hours.
+- Check bedding depth with the knee-drop test, level bedding to the curb, inspect lunge space and neck rails, and compare pen counts against your 10% surplus stall target (20% for fresh cows).
 
 ---
 ## References
