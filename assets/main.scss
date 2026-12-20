@@ -1,0 +1,18 @@
+---
+---
+@import "minima";
+
+.site-header {
+  background-color: #0F172A;
+  border-top: 5px solid #B91C1C;
+  border-bottom: 2px solid #B91C1C;
+}
+.site-title, .site-title:visited, .site-nav .page-link {
+  color: #F8FAFC !important;
+}
+a, a:visited {
+  color: #B91C1C;
+}
+h1, h2, h3 {
+  color: #0F172A;
+}
