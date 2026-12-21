@@ -1,56 +1,41 @@
 ---
 layout: default
-title: "Technical Blog"
-description: "Practical, peer-reviewed briefings on intensive dairy herd management, nutrition, cow comfort, transition health, and farm economics."
+title: "Dairy Field Notes & Briefings"
+description: "Practical notes on cow comfort, ruminant physiology, TMR nutrition, and intensive herd economics in metric units."
 ---
 {% assign latest_post = site.posts | first %}
 
 <section class="blog-hero">
   <div class="container">
-    <nav class="breadcrumb-nav" aria-label="Breadcrumb">
-      <a href="https://kukaf.com">kukaf.com</a>
-      <span class="breadcrumb-sep" aria-hidden="true">/</span>
-      <span aria-current="page">Blog</span>
-    </nav>
-
     <div class="blog-hero-top">
-      <p class="kicker">Kukaf Dairy Consulting &middot; Technical Publication</p>
-      <h1 class="blog-hero-title">Evidence-Based Intensive Dairy Briefings</h1>
+      <h1 class="blog-hero-title">Dairy Field Notes &amp; Briefings</h1>
       <p class="blog-hero-subtitle">
-        Research-grounded field guides on cow comfort, ruminant physiology, TMR nutrition, and confinement herd economics—reported in 100% SI metric standards.
+        Cow comfort, TMR nutrition, and parlor economics, written for intensive herd managers (metric units).
       </p>
     </div>
 
     {% if latest_post %}
       {% assign feat_cat = latest_post.category %}
       {% if feat_cat == nil or feat_cat == "" %}{% assign feat_cat = latest_post.categories | first %}{% endif %}
+      {% assign feat_cat_parts = feat_cat | split: " - " %}{% assign feat_cat_clean = feat_cat_parts | last %}
       {% assign feat_excerpt = latest_post.description %}
       {% if feat_excerpt == nil or feat_excerpt == "" %}{% assign feat_excerpt = latest_post.excerpt | strip_html | normalize_whitespace | truncate: 210 %}{% endif %}
       {% assign feat_words = latest_post.content | number_of_words %}
       {% assign feat_rt = feat_words | divided_by: 200 %}{% if feat_rt < 1 %}{% assign feat_rt = 1 %}{% endif %}
 
       <article class="featured-card" aria-label="Featured Latest Briefing">
-        <div>
-          <div class="featured-badges">
-            <span class="featured-label">Latest Briefing</span>
-            {% if feat_cat %}<span class="badge badge-category">{{ feat_cat }}</span>{% endif %}
-            {% if latest_post.level %}<span class="badge badge-level">{{ latest_post.level }}</span>{% endif %}
-          </div>
+        <div class="featured-body">
+          {% if feat_cat_clean and feat_cat_clean != "" %}
+            <p class="category-label featured-category">{{ feat_cat_clean }}</p>
+          {% endif %}
           <h2 class="featured-title">
             <a href="{{ latest_post.url | relative_url }}">{{ latest_post.title }}</a>
           </h2>
           <p class="featured-excerpt">{{ feat_excerpt }}</p>
           <div class="featured-meta">
-            <time datetime="{{ latest_post.date | date_to_xmlschema }}">{{ latest_post.date | date: "%B %-d, %Y" }}</time>
-            <span aria-hidden="true">&middot;</span>
             <span>{{ feat_rt }} min read</span>
           </div>
-        </div>
-
-        <div class="featured-aside">
-          <p class="featured-aside-label">Editorial Standard</p>
-          <p class="featured-aside-stat">Every briefing translates peer-reviewed ruminant science into measurable barn benchmarks.</p>
-          <a class="btn btn-primary" href="{{ latest_post.url | relative_url }}">Read Full Briefing &rarr;</a>
+          <a class="btn btn-primary featured-cta" href="{{ latest_post.url | relative_url }}">Read Full Briefing &rarr;</a>
         </div>
       </article>
     {% endif %}
@@ -59,30 +44,35 @@ description: "Practical, peer-reviewed briefings on intensive dairy herd managem
 
 <section class="articles-section" id="articles" aria-labelledby="articles-heading">
   <div class="container">
-    <h2 class="sr-only" id="articles-heading">All Technical Briefings</h2>
+    <h2 class="sr-only" id="articles-heading">All Briefings</h2>
 
     {% assign all_categories = "" %}
+    {% assign unique_cat_count = 0 %}
     {% for post in site.posts %}
       {% assign c = post.category %}
       {% if c == nil or c == "" %}{% assign c = post.categories | first %}{% endif %}
-      {% if c and c != "" %}
-        {% assign token = "|" | append: c | append: "|" %}
+      {% assign c_parts = c | split: " - " %}{% assign c_clean = c_parts | last %}
+      {% if c_clean and c_clean != "" %}
+        {% assign token = "|" | append: c_clean | append: "|" %}
         {% unless all_categories contains token %}
           {% assign all_categories = all_categories | append: token %}
+          {% assign unique_cat_count = unique_cat_count | plus: 1 %}
         {% endunless %}
       {% endif %}
     {% endfor %}
     {% assign unique_categories = all_categories | split: "|" %}
 
-    <div class="filter-toolbar" role="region" aria-label="Filter articles by category">
-      <div class="category-pills" id="category-pills">
-        <button type="button" class="filter-pill is-active" data-filter-category="all" aria-pressed="true">All Briefings</button>
-        {% for cat in unique_categories %}
-          {% if cat != "" %}
-            <button type="button" class="filter-pill" data-filter-category="{{ cat | downcase | escape }}" aria-pressed="false">{{ cat }}</button>
-          {% endif %}
-        {% endfor %}
-      </div>
+    <div class="filter-toolbar{% if unique_cat_count <= 1 %} filter-toolbar--single{% endif %}" role="region" aria-label="{% if unique_cat_count > 1 %}Filter and search articles{% else %}Search articles{% endif %}">
+      {% if unique_cat_count > 1 %}
+        <div class="category-pills" id="category-pills">
+          <button type="button" class="filter-pill is-active" data-filter-category="all" aria-pressed="true">All Briefings</button>
+          {% for cat in unique_categories %}
+            {% if cat != "" %}
+              <button type="button" class="filter-pill" data-filter-category="{{ cat | downcase | escape }}" aria-pressed="false">{{ cat }}</button>
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% endif %}
 
       <div class="toolbar-meta">
         <form class="site-search" role="search" aria-label="Search blog articles" autocomplete="off" onsubmit="return false;">
@@ -115,20 +105,21 @@ description: "Practical, peer-reviewed briefings on intensive dairy herd managem
           {% if card_category == nil or card_category == "" %}
             {% assign card_category = post.categories | first %}
           {% endif %}
+          {% assign card_cat_parts = card_category | split: " - " %}{% assign card_cat_clean = card_cat_parts | last %}
           {% assign card_excerpt = post.description %}
           {% if card_excerpt == nil or card_excerpt == "" %}
             {% assign card_excerpt = post.excerpt | strip_html | normalize_whitespace | truncate: 180 %}
           {% endif %}
           {% assign p_words = post.content | number_of_words %}
           {% assign p_rt = p_words | divided_by: 200 %}{% if p_rt < 1 %}{% assign p_rt = 1 %}{% endif %}
-          {% assign search_blob = post.title | append: " " | append: card_category | append: " " | append: card_excerpt | append: " " | append: post.content | strip_html | normalize_whitespace | downcase %}
+          {% assign search_blob = post.title | append: " " | append: card_cat_clean | append: " " | append: card_excerpt | append: " " | append: post.content | strip_html | normalize_whitespace | downcase %}
 
-          <article class="article-card" data-category="{{ card_category | default: '' | downcase | escape }}" data-search="{{ search_blob | escape }}">
+          <article class="article-card" data-category="{{ card_cat_clean | default: '' | downcase | escape }}" data-search="{{ search_blob | escape }}">
             <div class="card-top">
-              {% if card_category %}
-                <span class="badge badge-category">{{ card_category }}</span>
+              {% if card_cat_clean and card_cat_clean != "" %}
+                <span class="category-label">{{ card_cat_clean }}</span>
               {% else %}
-                <span class="badge badge-category">Technical Briefing</span>
+                <span class="category-label">Field Note</span>
               {% endif %}
               <span class="card-read-time">{{ p_rt }} min read</span>
             </div>
@@ -140,9 +131,6 @@ description: "Practical, peer-reviewed briefings on intensive dairy herd managem
             <p class="card-excerpt">{{ card_excerpt }}</p>
 
             <div class="card-footer">
-              <time class="card-date" datetime="{{ post.date | date_to_xmlschema }}">
-                {{ post.date | date: "%B %-d, %Y" }}
-              </time>
               <a class="card-read-more" href="{{ post.url | relative_url }}">Read &rarr;</a>
             </div>
           </article>
@@ -150,7 +138,7 @@ description: "Practical, peer-reviewed briefings on intensive dairy herd managem
       </div>
 
       <div class="empty-state" id="search-empty-state" hidden>
-        <p>No articles match your current filter<span id="search-empty-query-wrap"> for "<strong id="search-empty-query"></strong>"</span>.</p>
+        <p>No articles match your current filter<span id="search-empty-query-wrap" hidden> for "<strong id="search-empty-query"></strong>"</span>.</p>
         <button type="button" class="btn btn-secondary" id="reset-filters-btn">Clear filters</button>
       </div>
     {% else %}

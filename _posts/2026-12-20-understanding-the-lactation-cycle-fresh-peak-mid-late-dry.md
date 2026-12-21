@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Understanding the Lactation Cycle: Fresh, Peak, Mid, Late, and Dry Periods Explained"
+title: "The 305-Day Lactation Curve: From Fresh to Dry"
 slug: understanding-the-lactation-cycle-fresh-peak-mid-late-dry
 topic_id: KF-006
 category: "Cow Biology & Comfort"
 level: "1 - Basics"
 draft: false
 author: "Kukaf Consulting"
-description: "A stage-by-stage guide to the 305-day dairy lactation curve, negative energy balance, feed intake lag, and why the dry period sets up the next calving."
+description: "Intake lag and negative energy balance across each stage of lactation, and why dry-period management drives the next calving."
 ---
 
-# Understanding the lactation cycle: fresh, peak, mid, late, and dry periods explained
+# The 305-day lactation curve: from fresh to dry
 
 A cow's 305-day lactation is a biological marathon, with steep climbs, steady cruising miles, and a deliberate rest stop before the next start line. Peak milk yield arrives around 60 to 90 days in milk (DIM), yet dry matter intake (DMI) lags behind that climb during the critical first weeks after calving. Treating every cow in a herd as if she lives on a flat line of milk output leads to underfed fresh cows, over-conditioned late-lactation cows, and disappointing starts in the next cycle.
 

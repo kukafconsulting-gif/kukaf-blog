@@ -7,13 +7,15 @@ layout: null
     {% assign rt = words | divided_by: 200 %}{% if rt < 1 %}{% assign rt = 1 %}{% endif %}
     {% assign cat = post.category %}
     {% if cat == nil or cat == "" %}{% assign cat = post.categories | first %}{% endif %}
+    {% assign cat_parts = cat | split: " - " %}{% assign cat_clean = cat_parts | last %}
+    {% assign lvl_parts = post.level | split: " - " %}{% assign lvl_clean = lvl_parts | last %}
     {% assign desc = post.description %}
     {% if desc == nil or desc == "" %}{% assign desc = post.excerpt | strip_html | normalize_whitespace | truncate: 170 %}{% endif %}
     {
       "title": {{ post.title | jsonify }},
       "url": {{ post.url | absolute_url | jsonify }},
-      "category": {{ cat | default: "Technical Briefing" | jsonify }},
-      "level": {{ post.level | default: "" | jsonify }},
+      "category": {{ cat_clean | default: "Field Note" | jsonify }},
+      "level": {{ lvl_clean | default: "" | jsonify }},
       "date": {{ post.date | date: "%B %-d, %Y" | jsonify }},
       "date_iso": {{ post.date | date_to_xmlschema | jsonify }},
       "read_time": {{ rt }},

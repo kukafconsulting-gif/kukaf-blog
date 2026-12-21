@@ -10,8 +10,8 @@ For herd management advisory, technical collaborations, or questions regarding p
 
 ## Advisory & publication inquiries
 
-- **Advisory Overview:** [kukaf.com](https://kukaf.com)
-- **Technical Blog:** [blog.kukaf.com](https://blog.kukaf.com)
+- **Advisory Overview:** [kukaf.com](https://kukaf.com/)
+- **Technical Blog:** [blog.kukaf.com](https://blog.kukaf.com/)
 - **Direct Email:** `advisory@kukaf.com`
 - **Focus:** Intensive confinement (TMR) dairy systems, cow comfort audits, nutrition benchmarking, and transition herd management.
 

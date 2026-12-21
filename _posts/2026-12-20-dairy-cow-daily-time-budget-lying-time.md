@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "The Cow's Daily Time Budget: Why She Needs 12 to 14 Hours of Lying Time Every Day"
+title: "The 24-Hour Time Budget: Targeting 12–14 Hours of Lying Time"
 slug: "dairy-cow-daily-time-budget-lying-time"
 topic_id: "KF-002"
 category: "Cow Biology & Comfort"
 level: "Basics"
 draft: false
 author: "Kukaf Dairy Consulting"
-description: "Discover the lactating dairy cow's 24-hour time budget, why each extra hour of lying time adds 1.45–1.6 L of milk, and how to eliminate hidden standing bottlenecks."
+description: "Each extra hour of lying time adds roughly 1.45–1.6 L of milk. How to read the 24-hour clock and spot standing bottlenecks."
 ---
 
-# The cow's daily time budget: why she needs 12 to 14 hours of lying time every day
+# The 24-hour time budget: targeting 12–14 hours of lying time
 
 Every extra hour a lactating cow spends lying down supports 1.45 kg to 1.6 L more milk per day, according to research cited in *Large Dairy Herd Management* and *Dairy Herd Health*. When daily rest drops below 12 hours, farms leave roughly 1.1 kg of milk per cow per day on the table.
 

@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Why Chewing the Cud (Rumination) Is the Single Best Daily Indicator of Cow Health"
+title: "Rumination as a Daily Herd Health Signal"
 slug: why-chewing-the-cud-rumination-indicator-cow-health
 topic_id: KF-004
 category: "Cow Biology & Comfort"
 level: "1 - Basics"
 draft: false
 author: "Kukaf Consulting"
-description: "Learn why 50-60 chews per cud matters, how saliva buffers the rumen, and how to run a practical barn-wide rumination check."
+description: "Why 50–60 chews per cud matters for rumen buffering, plus a pen-side check for spotting early intake drops."
 ---
 
-# Why chewing the cud (rumination) is the single best daily indicator of cow health
+# Rumination as a daily herd health signal
 
 Before reaching for a thermometer during a morning barn walk, spend 10 seconds watching the resting cows. In a healthy group about one hour after feeding, more than 50% of the cows lying down should be steadily chewing their cud, working through 50 to 60 chews per bolus over a daily total of 7 to 9 hours. When that quiet rhythm slows down across a pen, digestive trouble, heat stress, or bunk failure is already hurting rumen efficiency and milk fat long before a clinical case shows up in the parlor.
 

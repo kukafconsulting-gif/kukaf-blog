@@ -166,13 +166,13 @@
           })
           .map(function (c) {
             var link = c.querySelector(".card-link");
-            var cat = c.querySelector(".badge-category");
-            var date = c.querySelector(".card-date");
+            var cat = c.querySelector(".category-label, .badge-category");
+            var rt = c.querySelector(".card-read-time");
             return {
               title: link ? link.textContent.trim() : "",
               url: link ? link.getAttribute("href") : "#",
               category: cat ? cat.textContent.trim() : "",
-              date: date ? date.textContent.trim() : ""
+              date: rt ? rt.textContent.trim() : ""
             };
           });
         renderDropdown(gridItems, raw.trim());

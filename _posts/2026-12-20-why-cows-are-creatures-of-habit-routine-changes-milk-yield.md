@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Why Cows Are 'Creatures of Habit' and How Routine Changes Drop Milk Yield"
+title: "How Routine Drift Drops Milk Yield"
 slug: why-cows-are-creatures-of-habit-routine-changes-milk-yield
 topic_id: KF-007
 category: "Cow Biology & Comfort"
 level: "1 - Basics"
 draft: false
 author: "Kukaf Consulting"
-description: "Discover why predictable milking times, on-schedule TMR delivery, and calm pen handling protect milk letdown and daily bulk-tank consistency."
+description: "Late TMR drops, shifted milking times, and rushed pen moves disrupt milk letdown and daily bulk-tank consistency."
 ---
 
-# Why cows are "creatures of habit" and how routine changes drop milk yield
+# How routine drift drops milk yield
 
 Shift morning milking by just 1 hour and watch what happens in the holding pen and the bulk tank. Cows gather restlessly along the gates, vocalize more, stand waiting on concrete longer than usual, and often leave milk behind when the parlor routine finally starts. Keeping daily schedules predictable is one of the lowest-cost management levers in intensive dairy farming because it protects milk letdown, steady feed intake, and lying time without buying a single new machine.
 

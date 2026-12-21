@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "What Is Intensive Dairy Farming, and How Does It Differ from Grazing Systems?"
+title: "Intensive Zero-Grazing vs. Pasture Dairy Systems"
 slug: "intensive-dairy-farming-vs-grazing-systems"
 topic_id: "KF-001"
 category: "Cow Biology & Comfort"
 level: "Basics"
 draft: false
 author: "Kukaf Dairy Consulting"
-description: "Learn how intensive zero-grazing TMR dairy systems differ from pasture-based grazing farms in housing, dry matter intake, milk yield, and cost structure."
+description: "Key differences in housing, dry matter intake, milk yield, and cost structure between confinement TMR herds and grazing farms."
 ---
 
-# What is intensive dairy farming, and how does it differ from grazing systems?
+# Intensive zero-grazing vs. pasture dairy systems
 
 Direct comparisons in *Dairy Herd Health* and *Large Dairy Herd Management* show that housed cows fed a Total Mixed Ration (TMR) produce roughly 50% more milk than cows grazing pasture alone. That gap comes down to intake: Holsteins eat 20% more dry matter on a TMR, walk less, and can be grouped so rations match lactation stage.
 

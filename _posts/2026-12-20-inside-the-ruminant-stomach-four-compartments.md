@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Inside the Ruminant Stomach: What the Rumen, Reticulum, Omasum, and Abomasum Actually Do"
+title: "Inside the Four Chambers: How Fiber Becomes Milk"
 slug: "inside-the-ruminant-stomach-four-compartments"
 topic_id: "KF-003"
 category: "Cow Biology & Comfort"
 level: "Basics"
 draft: false
 author: "Kukaf Dairy Consulting"
-description: "A clear guide to the four chambers of the dairy cow's stomach—rumen, reticulum, omasum, and abomasum—and how microbial fermentation turns fiber into milk."
+description: "How the rumen, reticulum, omasum, and abomasum work together so microbial fermentation converts fiber into milk."
 ---
 
-# Inside the ruminant stomach: what the rumen, reticulum, omasum, and abomasum actually do
+# Inside the four chambers: how fiber becomes milk
 
 Roughly 75% of a dairy cow's total energy comes from Volatile Fatty Acids (VFAs) made by microbes living inside her forestomachs. Mammals lack the enzymes needed to break down plant cell walls like cellulose and hemicellulose, so a cow depends on anaerobic bacteria, ciliated protozoa, anaerobic fungi, and archaea to digest silage, hay, and grass for her.
 

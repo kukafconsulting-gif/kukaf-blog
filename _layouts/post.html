@@ -9,6 +9,8 @@ layout: default
 {% if post_category == nil or post_category == "" %}
   {% assign post_category = page.categories | first %}
 {% endif %}
+{% assign post_cat_parts = post_category | split: " - " %}{% assign post_category_clean = post_cat_parts | last %}
+{% assign level_parts = page.level | split: " - " %}{% assign clean_level = level_parts | last %}
 
 {% assign ref_marker = '<h2 id="references">' %}
 {% assign has_references = false %}
@@ -27,19 +29,19 @@ layout: default
       <a href="https://kukaf.com">kukaf.com</a>
       <span class="breadcrumb-sep" aria-hidden="true">/</span>
       <a href="{{ '/' | relative_url }}">Blog</a>
-      {% if post_category %}
+      {% if post_category_clean and post_category_clean != "" %}
         <span class="breadcrumb-sep" aria-hidden="true">/</span>
-        <span>{{ post_category }}</span>
+        <span>{{ post_category_clean }}</span>
       {% endif %}
     </nav>
 
     <header class="article-header">
       <div class="article-badges">
-        {% if post_category %}
-          <span class="badge badge-category">{{ post_category }}</span>
+        {% if post_category_clean and post_category_clean != "" %}
+          <span class="category-label">{{ post_category_clean }}</span>
         {% endif %}
-        {% if page.level %}
-          <span class="badge badge-level">{{ page.level }}</span>
+        {% if clean_level and clean_level != "" %}
+          <span class="article-level-label">{{ clean_level }}</span>
         {% endif %}
       </div>
 

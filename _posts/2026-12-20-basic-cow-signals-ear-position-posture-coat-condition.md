@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Basic Cow Signals: Reading Ear Position, Posture, and Coat Condition at a Glance"
+title: "Barn-Walk Cow Signals: Ears, Posture, Coat, and Rumen Fill"
 slug: basic-cow-signals-ear-position-posture-coat-condition
 topic_id: KF-008
 category: "Cow Biology & Comfort"
 level: "1 - Basics"
 draft: false
 author: "Kukaf Consulting"
-description: "A practical barn-walk checklist for spotting early discomfort through ear position, back posture, coat condition, rumen fill, and alertness."
+description: "A practical field checklist for catching early discomfort through ear position, back posture, coat condition, rumen fill, and alertness."
 ---
 
-# Basic cow signals: reading ear position, posture, and coat condition at a glance
+# Barn-walk cow signals: ears, posture, coat, and rumen fill
 
 A calm daily barn walk acts as an early-warning radar. Cows rarely hide discomfort completely, yet they whisper their problems through subtle physical cues long before milk yield crashes in the parlor or fever shows up on a thermometer. Learning to read ear position, back posture, coat condition, and left-flank rumen fill takes only a few minutes per pen and turns every staff member into a sharper observer.
 

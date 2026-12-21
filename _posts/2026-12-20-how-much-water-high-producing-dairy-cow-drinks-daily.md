@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "How Much Water a High-Producing Dairy Cow Drinks Daily (57 to 110+ Liters)"
+title: "Daily Water Requirements for High-Yielding Cows (57–110+ L)"
 slug: how-much-water-high-producing-dairy-cow-drinks-daily
 topic_id: KF-005
 category: "Cow Biology & Comfort"
 level: "1 - Basics"
 draft: false
 author: "Kukaf Consulting"
-description: "Milk is roughly 87% water. Discover daily water requirements by lactation stage, trough hygiene standards, and how to prevent hidden intake bottlenecks."
+description: "Milk is roughly 87% water. Intake targets by lactation stage, trough hygiene checks, and how to catch hidden drinking bottlenecks."
 ---
 
-# How much water a high-producing dairy cow drinks daily (57 to 110+ liters)
+# Daily water requirements for high-yielding cows (57–110+ L)
 
 Milk is roughly 87% water. That single figure makes clean, readily available drinking water the top nutrient on any intensive dairy farm, ahead of energy, protein, or minerals. A lactating cow needs 57 to 110+ liters of fresh water every day depending on her milk yield, feed dry matter intake, and weather conditions. Restrict that supply for even a few hours through a dirty trough, a slow float valve, or crowded exit alleys, and milk production drops faster than with almost any ration mistake.
 
