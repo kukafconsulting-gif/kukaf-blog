@@ -7,3 +7,4 @@ permalink: /:title/
 
 # Drafts stay hidden on the live site until moved to _posts/
 show_drafts: false
+future: false
