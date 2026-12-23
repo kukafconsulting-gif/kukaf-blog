@@ -19,7 +19,7 @@
     });
 
     drawer.addEventListener("click", function (e) {
-      if (e.target.closest("a")) {
+      if (e.target.closest("a, button")) {
         setDrawerOpen(false);
       }
     });
@@ -29,6 +29,48 @@
         setDrawerOpen(false);
         menuBtn.focus();
       }
+    });
+  }
+
+  /* 1b. Accessible Contact Notice Modal */
+  var dialog = document.getElementById("inquiry-dialog");
+  var closeBtn = document.getElementById("inquiry-close-btn");
+  var openButtons = document.querySelectorAll("[data-open-inquiry]");
+  var closeButtons = document.querySelectorAll("[data-close-inquiry]");
+
+  function openInquiry() {
+    if (!dialog) return;
+    if (typeof dialog.showModal === "function") {
+      dialog.showModal();
+    } else {
+      dialog.setAttribute("open", "");
+    }
+  }
+
+  function closeInquiry() {
+    if (!dialog) return;
+    if (typeof dialog.close === "function") {
+      dialog.close();
+    } else {
+      dialog.removeAttribute("open");
+    }
+  }
+
+  openButtons.forEach(function (btn) {
+    btn.addEventListener("click", openInquiry);
+  });
+
+  closeButtons.forEach(function (btn) {
+    btn.addEventListener("click", closeInquiry);
+  });
+
+  if (closeBtn) {
+    closeBtn.addEventListener("click", closeInquiry);
+  }
+
+  if (dialog) {
+    dialog.addEventListener("click", function (e) {
+      if (e.target === dialog) closeInquiry();
     });
   }
 

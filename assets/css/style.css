@@ -1425,3 +1425,86 @@ summary:focus-visible {
     padding: 1.25rem 1.2rem;
   }
 }
+
+/* Accessible Contact Notice Modal
+   ========================================================================== */
+.inquiry-dialog {
+  width: min(500px, calc(100vw - 2rem));
+  padding: 0;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  color: var(--ink-body);
+  box-shadow: 0 22px 60px rgba(36, 27, 23, 0.24);
+}
+
+.inquiry-dialog::backdrop {
+  background-color: rgba(36, 27, 23, 0.56);
+  backdrop-filter: blur(3px);
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 1.75rem 1.15rem;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.modal-title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin: 0 0 0.25rem;
+}
+
+.modal-subtitle {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.modal-close {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-hairline);
+  background: transparent;
+  color: var(--ink-muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.modal-close:hover {
+  background-color: var(--bg-tint);
+  color: var(--ink-primary);
+}
+
+.modal-body {
+  padding: 1.4rem 1.75rem 1.75rem;
+}
+
+.modal-message {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--ink-body);
+  margin: 0;
+}
+
+.modal-actions {
+  margin-top: 1.35rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.modal-actions--end {
+  justify-content: flex-end;
+}

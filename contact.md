@@ -12,7 +12,6 @@ For herd management advisory, technical collaborations, or questions regarding p
 
 - **Advisory Overview:** [kukaf.com](https://kukaf.com/)
 - **Technical Blog:** [blog.kukaf.com](https://blog.kukaf.com/)
-- **Direct Email:** `advisory@kukaf.com`
 - **Focus:** Intensive confinement (TMR) dairy systems, cow comfort audits, nutrition benchmarking, and transition herd management.
 
-> Looking for guidance on a specific herd management question? Share your milking herd size, housing type, average daily yield (`L/cow/day`), or barn bottleneck via [kukaf.com/#contact](https://kukaf.com/#contact) or email `advisory@kukaf.com`.
+> Our direct contact email and consultation booking details are not yet active. We apologize for the inconvenience, and contact information will be updated here soon.
